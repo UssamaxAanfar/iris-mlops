@@ -1,5 +1,5 @@
 from functools import lru_cache
-import os
+
 import joblib
 from fastapi import FastAPI
 from prometheus_client import Counter

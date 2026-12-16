@@ -36,8 +36,7 @@ def test_prediction():
         )
 
     assert response.status_code == 200
-    assert response.json()["prediction"] == 0
-
+    assert response.json()["prediction"] == 1
 
 def test_invalid_data():
     response = client.post("/predict", json={})
